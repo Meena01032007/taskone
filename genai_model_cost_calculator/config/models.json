@@ -1,0 +1,28 @@
+{
+  "provider": "groq",
+  "note": "Fixed two-model configuration for GPT-OSS 120B and Qwen 3.6 27B. Verify live availability against your Groq account.",
+  "models": [
+    {
+      "id": "openai/gpt-oss-120b",
+      "display_name": "GPT-OSS 120B",
+      "provider": "groq",
+      "family": "gpt-oss",
+      "tokenizer_type": "gpt_oss_unverified_local",
+      "exact_local_tokenizer_available": false,
+      "availability_status": "needs_account_check",
+      "enabled": true,
+      "notes": "Listed in official Groq documentation (console.groq.com/docs/models). Verify live availability on your Groq account."
+    },
+    {
+      "id": "qwen/qwen3.6-27b",
+      "display_name": "Qwen 3.6 27B",
+      "provider": "groq",
+      "family": "qwen",
+      "tokenizer_type": "qwen_unverified_local",
+      "exact_local_tokenizer_available": false,
+      "availability_status": "needs_verification",
+      "enabled": true,
+      "notes": "Exact model ID qwen/qwen3.6-27b was not confirmed in current Groq docs (which list qwen/qwen3.8-27b); verify availability against your Groq account before assuming access."
+    }
+  ]
+}

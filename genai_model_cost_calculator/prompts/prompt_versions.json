@@ -1,0 +1,12 @@
+{
+  "active_version": "1.0",
+  "prompt_name": "GenAI Model Cost Estimator",
+  "versions": {
+    "1.0": {
+      "file": "cost_prompt_v1.txt",
+      "description": "Initial trusted cost explanation prompt with strict untrusted-input isolation, anti-injection rules, and factual uncertainty reporting.",
+      "created_at": "2026-12-13",
+      "status": "active"
+    }
+  }
+}

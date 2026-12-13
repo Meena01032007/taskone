@@ -1,0 +1,22 @@
+{
+  "currency": "USD",
+  "price_unit": "per_million_tokens",
+  "models": {
+    "openai/gpt-oss-120b": {
+      "display_name": "GPT-OSS 120B",
+      "input_rate": 0.33,
+      "output_rate": 0.71,
+      "pricing_source": "Official Groq Documentation (console.groq.com/docs/models)",
+      "last_verified": "2026-12-13",
+      "status": "verified"
+    },
+    "qwen/qwen3.6-27b": {
+      "display_name": "Qwen 3.6 27B",
+      "input_rate": null,
+      "output_rate": null,
+      "pricing_source": null,
+      "last_verified": null,
+      "status": "unverified"
+    }
+  }
+}
